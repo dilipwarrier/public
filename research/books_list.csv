@@ -1,5 +1,11 @@
 Title,Author,My Rating,Average Rating,Date Read,Date Added,Genre,Status
-Project Maven,Katrina Manson,,,,12/03/2026,engineering,to-read
+Chip War,Chris Miller,,4.4,,12/12/2026,engineering,to-read
+The most powerful idea in the world,William Rosen,,3.9,,12/12/2026,"engineering,western-history",to-read
+The industrial revolution in world history,Peter Stearns,,3.8,,12/12/2026,"engineering,western-history",to-read
+The origins of efficiency,Brian Potter,,4.1,,12/12/2026,engineering,to-read
+The Box, Marc Levinson,,3.9,,12/12/2026,business,to-read
+"Don't make me think, revisited",Steve Krug,,4.2,,12/12/2026,"engineering,design",to-read
+The Cuckoo's Egg,Clifford Stoll,,4.3,,12/12/2026,engineering,to-read
 How to think more and better,William B. Irvine,,4.0,,10/11/2026,"brain,science",to-read
 How to be a (happy) skeptic,Massimo Pigliucci,,4.0,,10/03/2026,philosophy,to-read
 Mercury Pictures Presents,Anthony Marra,,3.7,,09/06/2026,western-fiction,to-read
@@ -18,7 +24,6 @@ The laws of thought,Tom Griffiths,,4.0,,03/08/2026,"brain,science",to-read
 The DevOps Handbook,"Gene Kim, et al",,4.0,,10/10/2025,software,to-read
 A woman of no importance,Sonia Purnell,,4.0,,9/8/2024,"western-history, thriller",to-read
 The idea of the brain,Matthew Cobb,,4.0,,9/8/2024,"brain,science",to-read
-Other minds: the octopus and the evolution of intelligent life,Peter Godfrey-Smith,,4.0,,9/8/2024,"science,brain",to-read
 Automotive technology: a systems approach,Jack Erjavec,,4.0,,9/8/2024,"engineering,textbook",to-read
 Northern Spy,Flynn Berry,,4.0,,8/2/2024,"thriller,western-fiction",to-read
 Deep work,Cal Newport,,4.0,,09/10/2023,"brain,science",to-read
@@ -56,7 +61,9 @@ Thus Bad Begins,Javier Marias,,4.0,,11/6/2016,"thriller,western-fiction",to-read
 The rise and reign of the mammals,Steve Brusatte,,4.0,,07/25/2022,science,to-read
 Structures or why things don't fall down,J. E. Gordon,,4.0,,6/21/2025,engineering,to-read
 Building secure and reliable systems,Heather Adkins,,4.0,,4/13/2025,software,to-read
-Apple in China: The Capture of the World's Greatest Company,Patrick McGee,,4.5,,04/21/2026,"business,eastern-history",reading
+Other minds: the octopus and the evolution of intelligent life,Peter Godfrey-Smith,,4.0,,9/8/2024,"science,brain",reading
+Project Maven,Katrina Manson,2.0,4.0,12/10/2026,12/03/2026,engineering,read
+Apple in China: The Capture of the World's Greatest Company,Patrick McGee,5,4.5,12/11/2026,04/21/2026,"engineering,eastern-history",read
 Smarter Than You Think,Clive Thompson,2,4.0,11/13/2026,10/31/2026,brain,read
 Doing Good Better,William MacAskill,5.0,4.1,10/21/2026,10/10/2026,philosophy,read
 Guide to the Good Life: The Ancient Art of Stoic Joy,William B. Irvine,5,4.2,10/17/2026,05/04/2026,philosophy,read
@@ -382,7 +389,7 @@ The Whore's Child and Other Stories,Richard Russo,4,3.7,1/1/2014,10/10/2011,west
 That Old Cape Magic,Richard Russo,4,3.3,1/1/2014,10/10/2011,western-fiction,read
 Free to Choose: A Personal Statement,Milton Friedman,5,4.2,1/1/2014,10/8/2011,"economics,books-to-read-again",read
 The Blind Watchmaker: Why the Evidence of Evolution Reveals a Universe Without Design,Richard Dawkins,4,4.1,1/1/2014,10/8/2011,science,read
-The God Delusion,Richard Dawkins,5,3.9,1/1/2014,10/8/2011,"science,books-to-read-again",read
+The God Delusion,Richard Dawkins,5,3.9,1/1/2014,10/8/2011,science,read
 Truman,David McCullough,5,4.1,1/1/2014,10/7/2011,western-history,read
 The Moral Animal: Why We Are the Way We Are: The New Science of Evolutionary Psychology,Robert Wright,5,4.1,1/1/2014,10/7/2011,"science,books-to-read-again",read
 The Third Chimpanzee: The Evolution and Future of the Human Animal,Jared Diamond,4,4.1,1/1/2014,10/7/2011,science,read
