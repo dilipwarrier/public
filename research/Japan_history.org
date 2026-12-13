@@ -1,8 +1,8 @@
-#+TITLE: Emperor of Japan Meiji and his world 1852-1912 by Gordon Keene
+#+TITLE: Emperor Meiji of Japan
 #+FILETAGS: :History:Japan:
 #+STARTUP: show2levels inlineimages hideblocks
 
-* Emperor of Japan: Meiji and his world 1852-1912 by Gordon Keene
+* The Meiji restoration period in Japan                              :Review:
 
 Before 1854, Japan had been fairly closed off from the outside world for
 two centuries. The only exceptions were the Netherlands, Korea and China. In
@@ -64,3 +64,7 @@ overthrow the government, peasant uprisings, etc. Tempers flared with Korea
 about the treatment of Japanese traders in Tsushima. However, a war was
 narrowly avoided. A war at the time would have been harmful to Japan since
 its military was not particularly strong.
+
+** References
+
+- Emperor of Japan: Meiji and his world 1852-1912 by Gordon Keene
