@@ -197,44 +197,5 @@ and communicates with its engineers.
 - What HRIS or management tools are we using in this phase to track
   organizational charts and compensation bands?
 
-* Tasks
 
-** Archive                                                          :ARCHIVE:
 
-*** DONE Start on-boarding document
-:PROPERTIES:
-:ARCHIVE_TIME: 2026-05-03 Sun 16:09
-:END:
-:LOGBOOK:
-CLOCK: [2026-05-01 Fri 15:55]--[2026-05-01 Fri 16:55] =>  1:00
-:END:
-
-*** DONE Check in with Ricardo
-SCHEDULED: <2026-05-07 Thu>
-:PROPERTIES:
-:EFFORT: 00:15
-:BENEFIT: 10
-:RATIO: 0.40
-:ARCHIVE_TIME: 2026-05-07 Thu 11:51
-:END:
-
-*** DONE [#A] Update introductory presentation for Teradyne
-SCHEDULED: <2026-05-04 Mon>
-:PROPERTIES:
-:EFFORT: 00:15
-:BENEFIT: 10
-:RATIO: 0.40
-:ARCHIVE_TIME: 2026-05-17 Sun 21:37
-:END:
-
-*** DONE Setup Ansible so that Teradyne laptop can have a minimal Windows/WSL setup
-:PROPERTIES:
-:EFFORT:  02:00
-:BENEFIT: 500
-:ARCHIVE_TIME: 2026-05-17 Sun 21:37
-:END:
-:LOGBOOK:
-CLOCK: [2026-05-07 Thu 09:01]--[2026-05-07 Thu 11:51] =>  2:50
-CLOCK: [2026-05-07 Thu 07:30]--[2026-05-07 Thu 08:00] =>  0:30
-CLOCK: [2026-05-07 Thu 06:18]--[2026-05-07 Thu 06:51] =>  0:33
-:END:

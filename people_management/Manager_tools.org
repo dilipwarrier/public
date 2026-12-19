@@ -479,7 +479,6 @@ retribution might be a factor.
 
     [[https://www.manager-tools.com/2011/05/peer-one-ones-part-1][Podcast link]]
 
-*** Manager tools: What you call politics, we call collaboration     :quotes:
 
 ** Conflicts with peers
 
@@ -678,7 +677,6 @@ Executives assign people (see also [[#change_mgmt][Change management]]).
 
 They decide "who will do what, by when".
 
-** Peter Drucker: An executive has not completed a decision until they have assigned someone to take the next steps :quotes:
 
 * Change management                                                  :Review:
    :PROPERTIES:
@@ -1235,9 +1233,7 @@ Clearly ask: "What is your decision?"
    and roughly how much. You want to stay out of the weeds in terms of
    details and communicate only the intent.
 
-*** Dwight Eisenhower: Plans are nothing; planning is everything.    :quotes:
 
-*** Manager tools: Good judgement comes from experience, experience comes from bad judgement. :quotes:
 
 ** Executive waypoint
 
@@ -1338,7 +1334,6 @@ Clearly ask: "What is your decision?"
    is dispositive. Think of the scene from "Men In Black": You put on a
    black suit and it's the only suit you'll ever wear.
 
-*** Jane Austen: It isn't what we say or think that defines us, but what we do. :quotes:
 
 ** Ditch the ladder
 

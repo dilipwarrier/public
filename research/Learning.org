@@ -202,7 +202,6 @@ above.
    :END:
 
 
-   - State "DONE"       from "TODO"       [2026-04-13 Mon 20:22]
 
 ** Management
 
@@ -217,7 +216,6 @@ Reviewed last on [2026-11-22 Sun]
 
 There are a lot of articles in this section.
 
-* Manager Tools: You do not stop learning when you grow old, you grow old when you stop learning. :quotes:
 
 * Tasks
 

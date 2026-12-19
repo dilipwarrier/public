@@ -141,37 +141,15 @@ specific steps, you'll feel the stress reduce.
 - [[https://www.youtube.com/watch?v=s71nJQqzYRQ][Interview by Aaron Ross Sorkin]]
 - [[https://youtu.be/f3NBQcAqyu4?si=xpDnFbwePNySOa5f][Interview by David Rubenstein]]
 
-** Quotes
 
-*** Jeff Bezos: Your margin is my opportunity.                       :quotes:
 
-*** Jeff Bezos: Human beings tend to overestimate risk and underestimate opportunity. :quotes:
 
-*** Jeff Bezos: Customers are divinely discontented. Yesterday's wow quickly becomes today's ordinary. :quotes:
 
-*** Jeff Bezos: All the positive emotions - joy, optimism, etc. - were allowed in my family. The only negative emotion allowed was anger; never fear and anxiety. :quotes:
 
-*** Jeff Bezos: Missionaries want to build great products; mercerenaries want to build companies and flip them. Missionaries have curiosity, passion and customer centricity. :quotes:
 
-*** Jeff Bezos: You cannot catch the latest wave; you have to position yourself and wait for the wave. :quotes:
 
-*** Jeff Bezos: Assume that your customers have infinite information. They can find anything they need to know about you or your competition. :quotes:
 
-* Tasks
 
-** Archive                                                          :ARCHIVE:
-
-*** DONE Analyze DynamoDB outage                                   :Software:
-SCHEDULED: <2025-10-26 Sun>
-:PROPERTIES:
-:EFFORT:  02:00
-:BENEFIT: 100
-:RATIO: 0.50
-:ARCHIVE_TIME: 2025-10-26 Sun 21:36
-:END:
-:LOGBOOK:
-CLOCK: [2025-10-26 Sun 07:46]--[2025-10-26 Sun 09:46] =>  2:00
-:END:
 
 * References
 

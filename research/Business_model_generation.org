@@ -43,7 +43,6 @@
    e.g. self-service, dedicated personal assistance, communities,
    co-creation etc.
 
-** Revenue streams
 
 ** Key resources
 
@@ -52,7 +51,6 @@
 
    See also discussion of the [[file:Business_strategy.org][VRIO resource framework]].
 
-** Key activities
 
 ** Key partnerships
 

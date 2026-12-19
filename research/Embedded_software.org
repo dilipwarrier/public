@@ -43,7 +43,6 @@ Their product is the Integrity OS.
 
 ** QNX
 
-** Automotive Grade Linux (AGL)
 
 * Development toolkit vendors
 

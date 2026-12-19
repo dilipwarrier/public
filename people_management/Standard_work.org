@@ -40,45 +40,6 @@
    :ARCHIVE_TIME: 2025-08-29 Fri 16:46
    :END:
 
-***** DONE Review and approve metrics updates from direct reports
-    SCHEDULED: <2025-09-08 Mon>
-   :PROPERTIES:
-   :EFFORT: 00:15
-   :BENEFIT: 10
-   :RATIO: 0.40
-   :ARCHIVE_TIME: 2025-09-14 Sun 21:06
-   :END:
-
-***** DONE Send reviewed and approved metrics and goals to org
-    SCHEDULED: <2025-09-10 Wed>
-   :PROPERTIES:
-   :EFFORT: 00:15
-   :BENEFIT: 10
-   :RATIO: 0.40
-   :ARCHIVE_TIME: 2025-09-14 Sun 21:06
-   :END:
-
-***** DONE Send metrics and goals updates to manager to review
-    SCHEDULED: <2025-09-08 Mon>
-   :PROPERTIES:
-   :EFFORT: 00:15
-   :BENEFIT: 10
-   :RATIO: 0.40
-   :ARCHIVE_TIME: 2025-09-22 Mon 05:48
-   :END:
-
-***** DONE Setup tasks for next metrics review - pick day 0 as the Monday of the last working week in the month
-    SCHEDULED: <2025-09-15 Mon>
-   :PROPERTIES:
-   :EFFORT: 00:15
-   :BENEFIT: 10
-   :RATIO: 0.40
-   :ARCHIVE_TIME: 2025-09-22 Mon 05:48
-   :END:
-
-
-:end:
-
 ** Skip level meetings                                             :Meetings:
 
 I hold skip-level meetings with a sub-group of my skip-levels 2 months
@@ -109,36 +70,6 @@ in a quarter. The third month is a town hall meeting.
    :RATIO: 0.40
    :ARCHIVE_TIME: 2025-08-24 Sun 21:28
    :END:
-
-***** DONE Answer questions left-over from skip-level
-    SCHEDULED: <2025-08-21 Thu>
-   :PROPERTIES:
-   :EFFORT: 00:15
-   :BENEFIT: 10
-   :RATIO: 0.40
-   :ARCHIVE_TIME: 2025-08-24 Sun 21:28
-   :END:
-
-***** DONE Setup post-meeting survey link for skip-level
-    SCHEDULED: <2025-08-27 Wed>
-   :PROPERTIES:
-   :EFFORT: 00:15
-   :BENEFIT: 10
-   :RATIO: 0.40
-   :ARCHIVE_TIME: 2025-08-29 Fri 16:46
-   :END:
-
-***** DONE Setup tasks for next skip level
-    SCHEDULED: <2025-08-27 Wed>
-   :PROPERTIES:
-   :EFFORT: 00:15
-   :BENEFIT: 10
-   :RATIO: 0.40
-   :ARCHIVE_TIME: 2025-08-29 Fri 16:46
-   :END:
-
-
-:end:
 
 ** Town hall meetings                                              :Meetings:
 

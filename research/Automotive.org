@@ -209,7 +209,6 @@ SCHEDULED: <2027-05-30 Sun +52w>
 :PRIORITY_NUM: 2
 :VALUE:    -90.00
 :END:
-- State "DONE"       from "TODO"       [2026-06-13 Sat 08:21]
 :LOGBOOK:
 CLOCK: [2025-06-08 Sun 08:28]--[2025-06-08 Sun 10:07] =>  1:39
 :END:

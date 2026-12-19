@@ -184,7 +184,6 @@ more (in the realm of $100M) to train.
 
 * The practice of AI
 
-** GitHub Copilot usage
 
 ** Llama
 

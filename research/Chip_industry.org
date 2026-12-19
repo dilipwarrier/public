@@ -107,7 +107,6 @@ have up to 20 wiring layers stacked up, one on top of another.
 Manufacturers like TSMC (also on that list) then manufacture
 semiconductor chips using this layering technology.
 
-** Anonymous: When everybody is digging for gold, it's good to be in the pick and shovel business :quotes:
 
 * References
 

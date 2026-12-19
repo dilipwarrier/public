@@ -73,7 +73,6 @@ follows.
 - Practitioners must be aware of the tools trap. They must not assume that tools
   alone can bring about process excellence.
 
-** Andy Hunt: Software isn't designed in a tool, it is created in our heads. :quotes:
 
 ** References
 
@@ -156,7 +155,6 @@ follows.
     will always shortchange someone. Sorry, that's a classroom –
     another point in favor of homeschooling.
 
-** Morpheus: Neo, there's a difference between knowing the path and walking the path. :quotes:
 
 ** References
 
@@ -225,7 +223,6 @@ cleanly described through such models.
 
 - Models of the mind, Grace Lindsay
 
-** Bertrand Russell: The trouble with the world is that the stupid are cocksure and the intelligent full of doubt. :quotes:
 
 * Reasoning and bias                                                 :Review:
 :PROPERTIES:

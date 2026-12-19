@@ -34,18 +34,5 @@ Other minds: the octopus and the evolution of...  : Peter Godfrey-Smith  (4.0, b
   - [[https://en.wikipedia.org/wiki/JCB_Prize][JCB prize for Indian fiction]]
   - [[https://www.asist.org/programs-services/awards-honors/best-book-award/book-recipients/][Information Science Books]] awards
 
-* Tasks
 
-** Archive                                                          :ARCHIVE:
 
-*** DONE Look at JCB prize Indian books
-:PROPERTIES:
-:EFFORT:  00:15
-:BENEFIT: 10
-:RATIO: 0.40
-:ARCHIVE_TIME: 2025-10-26 Sun 21:36
-:END:
-:LOGBOOK:
-CLOCK: [2025-10-24 Fri 09:00]--[2025-10-24 Fri 09:28] =>  0:28
-:END:
-[2025-10-24 Fri]

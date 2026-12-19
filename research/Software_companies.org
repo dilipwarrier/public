@@ -33,8 +33,5 @@ GNU, Emacs, etc.
 
 See [[id:c9c9b3aa-bd10-46eb-9c7c-f804bbefc94a][Apache and CNCF]].
 
-** Linux Foundation
 
-** Python Software Foundation
 
-** Wes Bush: Truly great software companies are built to be product-led :quotes:
