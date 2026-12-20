@@ -43,14 +43,12 @@
    e.g. self-service, dedicated personal assistance, communities,
    co-creation etc.
 
-
 ** Key resources
 
    What key resources will the company use to support the business
    model? e.g. intellectual property, brand, people etc.
 
    See also discussion of the [[file:Business_strategy.org][VRIO resource framework]].
-
 
 ** Key partnerships
 

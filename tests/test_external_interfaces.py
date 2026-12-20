@@ -3,6 +3,7 @@
 
 import json
 import os
+import shutil
 import sys
 
 CONTRACT_FILE = "external_interfaces.json"
@@ -59,7 +60,16 @@ def _validate_route(
                 f"{', '.join(missing_fields)}."
             )
             return 1
-        return 0
+        errors = 0
+        for field in ("command", "read_command"):
+            command = route[field]
+            if not shutil.which(command):
+                print(
+                    f"Invalid Jira route for '{list_title}': {field} "
+                    f"'{command}' is not an accessible executable."
+                )
+                errors += 1
+        return errors
 
     print(f"Invalid route type for Google Tasks list '{list_title}': {route_type!r}.")
     return 1
@@ -99,7 +109,7 @@ def main() -> None:
                 errors += 1
 
     if errors > 0:
-        print(f"\nContract validation failed! {errors} missing file(s).")
+        print(f"\nContract validation failed! {errors} error(s).")
         sys.exit(1)
 
     print("Contract validation passed. All mapped files and routes are valid.")

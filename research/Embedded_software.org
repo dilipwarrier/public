@@ -43,7 +43,6 @@ Their product is the Integrity OS.
 
 ** QNX
 
-
 * Development toolkit vendors
 
 ** Qt Group

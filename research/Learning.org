@@ -201,8 +201,6 @@ above.
    :VALUE:    -15.00
    :END:
 
-
-
 ** Management
 
 (org-tags-view nil "Management-quotes+LEVEL=1")
@@ -215,7 +213,6 @@ above.
 Reviewed last on [2026-11-22 Sun]
 
 There are a lot of articles in this section.
-
 
 * Tasks
 

@@ -19,5 +19,7 @@ fix: setup
 
 # Run all tests
 test: check
+    @echo "Testing external interface command validation..."
+    @python3 tests/test_external_interface_commands.py
     @echo "Validating external file interfaces..."
     @python3 tests/test_external_interfaces.py
