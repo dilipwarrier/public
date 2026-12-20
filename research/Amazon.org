@@ -141,16 +141,6 @@ specific steps, you'll feel the stress reduce.
 - [[https://www.youtube.com/watch?v=s71nJQqzYRQ][Interview by Aaron Ross Sorkin]]
 - [[https://youtu.be/f3NBQcAqyu4?si=xpDnFbwePNySOa5f][Interview by David Rubenstein]]
 
-
-
-
-
-
-
-
-
-
-
 * References
 
 - [[https://www.youtube.com/watch?v=O4MtQGRIIuA][2012 re:Invent fireside chat]] with Jeff

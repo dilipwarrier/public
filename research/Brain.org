@@ -73,7 +73,6 @@ follows.
 - Practitioners must be aware of the tools trap. They must not assume that tools
   alone can bring about process excellence.
 
-
 ** References
 
 - Andy Hunt, Pragmatic Thinking and Learning
@@ -155,7 +154,6 @@ follows.
     will always shortchange someone. Sorry, that's a classroom –
     another point in favor of homeschooling.
 
-
 ** References
 
 - Bryan Caplan, [[https://www.econlib.org/teaching-teaching/][Teaching teaching]]
@@ -222,7 +220,6 @@ cleanly described through such models.
 ** References
 
 - Models of the mind, Grace Lindsay
-
 
 * Reasoning and bias                                                 :Review:
 :PROPERTIES:

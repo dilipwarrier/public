@@ -41,7 +41,6 @@ development. They should, however, avoid code in the critical
 path. They can work on lower priority stories, automation, code
 reviews, etc.
 
-
 ** Documenting the structure
 
 The structure of a system can be described in detail through the [[https://c4model.com/][C4 method]].

@@ -107,7 +107,6 @@ have up to 20 wiring layers stacked up, one on top of another.
 Manufacturers like TSMC (also on that list) then manufacture
 semiconductor chips using this layering technology.
 
-
 * References
 
 1. Ben Thompson, [[https://stratechery.com/2025/u-s-intel/][U.S. Intel]], Aug 2025.
