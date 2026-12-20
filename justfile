@@ -6,20 +6,22 @@ default:
 
 # Check required uv tools
 setup:
-    @tools="$(uv tool list)" && printf '%s\n' "$tools" | grep -qx -- '- lint_Org_files' || { echo "lint_Org_files must be installed as a uv tool" >&2; exit 1; }
+    @command -v uv >/dev/null || { echo "uv must be installed" >&2; exit 1; }
+    @tools="$(uv tool list)" || exit 1; for cmd in lint_Org_files validate_external_interfaces; do \
+        printf '%s\n' "$tools" | grep -qx -- "- $cmd" && command -v "$cmd" >/dev/null || \
+            { echo "$cmd must be installed as a uv tool and available on PATH" >&2; exit 1; }; \
+    done
 
 # Check Org file style
 check: setup
     @echo "=== Checking Org files ==="
-    uv run lint_Org_files -p .
+    lint_Org_files -p .
 
 # Auto-fix Org file style issues where possible
 fix: setup
-    uv run lint_Org_files -p . --fix
+    lint_Org_files -p . --fix
 
 # Run all tests
 test: check
-    @echo "Testing external interface command validation..."
-    @python3 tests/test_external_interface_commands.py
     @echo "Validating external file interfaces..."
-    @python3 tests/test_external_interfaces.py
+    validate_external_interfaces --root .

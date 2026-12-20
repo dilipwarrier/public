@@ -9,3 +9,13 @@ feel free to do so under the license terms.
 These documents are available to the public in [[https://github.com/dilipwarrier/public][this Github repository]].
 
 See the [[file:sitemap.org][site map]] for details.
+
+* Validation
+
+Install =just=, =uv=, and the toolkit as a uv tool from a checkout that
+provides =lint_Org_files= and =validate_external_interfaces=. Follow the
+toolkit's installation instructions. Both commands must be on =PATH=.
+
+Run =just test= to check Org style and validate =external_interfaces.json=.
+=just check= is read-only; use =just fix= to apply supported Org style fixes.
+Validator implementation tests belong to the toolkit.
