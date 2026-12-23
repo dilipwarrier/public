@@ -11,8 +11,16 @@ I structure all my reading and learning according to the categories
 listed here.
 
 ** TODO Read next in [[id:dcfebe6a-eced-4491-86e3-6ef765250d77][Learning categories]], then move the section down
-SCHEDULED: <2026-11-29 Sun +1w>
+SCHEDULED: <2027-01-03 Sun +1w>
+:PROPERTIES:
+:LAST_REPEAT: [2026-12-23 Wed 05:56]
+:END:
 
+- State "DONE"       from "TODO"       [2026-12-23 Wed 05:56]
+- State "DONE"       from "TODO"       [2026-12-23 Wed 05:56]
+- State "DONE"       from "TODO"       [2026-12-23 Wed 05:56]
+- State "DONE"       from "TODO"       [2026-12-23 Wed 05:56]
+- State "DONE"       from "TODO"       [2026-12-23 Wed 05:56]
 ** History
 
 (org-tags-view nil "History-quotes+LEVEL=1")
