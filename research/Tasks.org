@@ -1,7 +1,6 @@
-#+TITLE: The principles and practice of task management
+#+TITLE: Principles and practice of task management
 #+FILETAGS: :Management:
 #+STARTUP: show2levels inlineimages hideallblocks
-#+FILE: The principles and practice of task management
 
 * Generation of a set of tasks with an offset from a deadline
 
@@ -116,6 +115,84 @@ and are basically a cost-benefit analysis.
 |---------------+-------------+---------------|
 | Not important | Delegate it | Eliminate it  |
 |---------------+-------------+---------------|
+
+* Getting things done                                                :Review:
+
+** 6-Level model of work
+
+- H5 :: Life
+- H4 :: Long-term visions
+- H3 :: 1-2 year goals
+- H2 :: Areas of focus & accountability
+- H1 :: Current projects
+- H0 :: Current actions
+
+** Overview Checklist
+
+There may be many levels for work & personal life. Each level should
+be periodically evaluated.
+
+** Core Values (Highest Level)
+
+- Job
+- Career
+- Family
+- Friends
+- Community
+- Wellness
+- Finances
+- Learning & Creative expression
+- Home & product maintenance
+
+** Next Level of Categorization
+
+Moving down into each of these, there is the next level of
+categorization. For instance, for career & job:
+
+- Team morale and interactions
+- Processes
+- Workload - doing and delegating
+- Communications - upwards, downwards & sideways
+- Technology
+- Projects
+- Relations with peers
+- Relations with superiors
+- Team coaching & mentoring
+
+** Organization System & Principles
+
+- Being organized means that where something is matches what it means
+  to you. e.g. If you need a reminder about a phone call to make, it
+  is where you expect such a reminder to be.
+- As a result, your organization system will evolve continuously.
+
+** Seven Categories of Things to Keep Track Of
+
+1. Projects list (In my terminology: Active epics)
+2. Project support material
+3. Calendar actions & info (Periodic tasks)
+4. Next actions list (Next tasks on epics)
+5. Waiting for list
+6. Reference material
+7. Someday / Maybe List (Product backlog)
+
+** Rules & Contexts
+
+- "Calendar actions" must only be things that must get done on a
+  particular day. All others should go into a "Next actions" list.
+
+- "As soon as I can" actions should be categorized by the context required for the actions. e.g.
+  - Calls
+  - At Computer
+  - Errands
+  - At Office
+  - At Home
+  - Agendas (for people and meetings)
+  - Read / review
+
+** References
+
+- Getting things done, David Allen
 
 * The calculation of cost and benefit                                :Review:
 
