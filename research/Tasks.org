@@ -75,9 +75,8 @@ field matches text in the tag.
 
 * Possible criteria for task prioritization                          :Review:
 
-One could use the Eisenhower matrix, as described below. Alternately, the
-Effective Altruism organization method for deciding what to work on may be
-useful. The criteria they use are as follows.
+The Effective Altruism organization uses the following criteria to
+rank potential projects.
 - Scale
 - Solvability
 - Personal fit
@@ -132,17 +131,19 @@ and are basically a cost-benefit analysis.
 There may be many levels for work & personal life. Each level should
 be periodically evaluated.
 
-** Core Values (Highest Level)
+** Core Values
 
 - Job
 - Career
 - Family
 - Friends
-- Community
-- Wellness
-- Finances
-- Learning & Creative expression
-- Home & product maintenance
+- Health
+- Music
+- Learning
+- Maintenance
+  + Home
+  + Products like cars
+  + Finances
 
 ** Next Level of Categorization
 
@@ -232,7 +233,7 @@ years. Using a 10% discount rate, your total savings is:
 t*365*[1 + (1/1.1) + (1/1.1)^2] = t*365*2.74
                                 = t*1000
 
-So, that's the upper bound on how much effort you should spend on
+So, that's the upper bound on how many units of effort you should spend on
 that improvement.
 
 For instance, if you save 1 calendar-min/day for 3 years, you can spend up
