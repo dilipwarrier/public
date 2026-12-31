@@ -44,3 +44,12 @@ and asks for it to be saved. If the user already explicitly requested a
 specific destination and a write, follow that instruction while still
 providing the recommendation. When saving, preserve existing content and
 place the new section at the end unless the user specifies otherwise.
+
+After each Org document update, run both `just check` and `just test` from the
+repository root. Fix all issues they report, including issues in other files,
+and rerun both commands until they pass. Preserve existing content and user
+changes when fixing issues. If a problem cannot be resolved, report the
+failure and its cause.
+
+When asked to commit, commits may go directly to the repository's default
+branch; a separate branch is not required.

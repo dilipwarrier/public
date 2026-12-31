@@ -1,9 +1,10 @@
 #+TITLE: Apple in China
+#+FILETAGS: :Business:
 #+AUTHOR: Notes by Dilip Warrier
 #+DATE: 2026-12-31
 #+OPTIONS: toc:t num:nil
 
-* Apple in China
+* Apple in China                                                     :Review:
 
 Apple turned to outsourced manufacturing under financial pressure,
 then built deep supplier capabilities in China. According to these
@@ -136,4 +137,4 @@ accelerates
 
 ** References
 
-- "Apple in China", by "Patrick McGee".
+- "Apple in China", by Patrick McGee.
