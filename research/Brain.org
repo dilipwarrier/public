@@ -626,3 +626,84 @@ layer called mRNA in the ribosomes.
 ** References
 
 - Sean Carroll, "The big picture"
+
+* Other minds: octopus intelligence                                  :Review:
+
+Octopuses offer an example of intelligence that evolved independently
+of our vertebrate lineage. Their nervous systems, bodies, and ways of
+sensing the world differ substantially from ours.
+
+Cephalopods, the group that includes octopuses, share a distant common
+ancestor with vertebrates. My notes place that ancestor roughly 600
+million years ago, before the Cambrian period. Since then, the two
+lineages have evolved independently.
+
+** A different nervous system and body
+
+An octopus has a central brain, but neural processing also takes place
+in its arms. Humans have a different arrangement, although processing
+also occurs outside the human brain.
+
+Despite their different evolutionary paths, octopuses and humans both
+have eyes that form an image on a retina, the light-sensitive layer at
+the back of the eye.
+
+Octopuses are generally solitary rather than social. They can, however,
+recognize individuals: an octopus that repeatedly encounters a human
+can recognize that person later.
+
+An octopus has no vertebrae and can squeeze its soft body through a
+hole only slightly larger than its eye.
+
+** Color and perception
+
+Cephalopods can rapidly change their skin's colors and patterns. They
+have pigment-containing structures called chromatophores in their
+skin, along with layers of cells that reflect light. Together, these
+layers produce varied displays.
+
+Octopuses appear to have only one type of photoreceptor in their eyes,
+which raises the question of how they perceive color. My notes describe
+two possible explanations:
+
+- Light-sensitive cells in the skin might contribute to detecting light
+  beneath the chromatophores.
+- Chromatic aberration—the way different wavelengths of light come
+  into focus at different distances—might provide information about
+  color through the shape and focusing of the eye.
+
+These are hypotheses, not established explanations in these notes. The
+notes do not identify the studies or establish that skin sensing or
+chromatic aberration gives octopuses color vision.
+
+** Why is an octopus's life so short?
+
+My notes ask why an animal with a complex brain might live only one or
+two years. Lifespans vary among species, but evolutionary biology
+offers possible explanations for short lives.
+
+Predators, accidents, and other hazards mean that many individuals die
+before reaching old age. Natural selection can therefore be less
+effective at removing mutations whose harmful effects occur late in
+life, after reproduction. This can allow such mutations to persist; it
+does not require their carriers to reproduce more often because they
+live longer.
+
+A second possibility is that a mutation benefits an animal early in
+life, even if it causes deterioration, or senescence, later. Selection
+may favor its early benefit despite the later cost.
+
+These ideas may help explain short octopus lifespans, but the notes do
+not establish which mechanisms account for them.
+
+** Summary
+
+Octopuses combine distributed neural processing, flexible bodies, and
+striking color displays. Their independent evolutionary history makes
+them a useful comparison for thinking about intelligence and
+perception. Questions remain about how they perceive color and why
+their lives are short.
+
+** References
+
+- "Other Minds", by Peter Godfrey-Smith.
