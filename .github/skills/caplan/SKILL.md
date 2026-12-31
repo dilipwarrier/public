@@ -51,5 +51,8 @@ and rerun both commands until they pass. Preserve existing content and user
 changes when fixing issues. If a problem cannot be resolved, report the
 failure and its cause.
 
-When asked to commit, commits may go directly to the repository's default
-branch; a separate branch is not required.
+After saving a note and passing both checks, commit the note and any fixes
+made for those checks to the repository's default branch, then push the commit
+to that branch. Do not include unrelated existing changes in the commit. If
+the default branch cannot be used without disturbing existing work, report
+the blocker instead of committing elsewhere. Report any push failure.
