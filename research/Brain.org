@@ -242,10 +242,9 @@ idea. We do not take the time to consider any evidence against minimum
 wage. These are examples of [[id:f6f6eca3-e5dc-4cb5-a014-d8365e9ccd35][Availability bias]] and [[id:5edfd48d-7873-443c-b2c4-7c7c1d10fd68][First conclusion
 bias]] in action.
 
-There are studies that show that, even when we are informed that all
-human beings have biases, we use that information to adjust our view
-of others but not of ourselves. This is an example of [[id:ab7a8dca-d2cb-48cb-9c26-a9bc7f67f740][Attribution
-bias]].
+Studies show that, when we are informed that all humans have biases,
+we use that information to adjust our view of others but not of
+ourselves. This is an example of [[id:ab7a8dca-d2cb-48cb-9c26-a9bc7f67f740][Attribution bias]].
 
 Our reasoning has not evolved to help us find truth. It has evolved to
 help us argue, persuade, and manipulate other people.
@@ -270,10 +269,9 @@ as cure-alls. They are usually not.
 
 To counter focusing bias, you must step back and analyze how much of
 your daily life is spent in the area you are focusing on. For example,
-if you spend 5 days a week in the office, you are unlikely to
-appreciate sunny weather much during that time. Thus, moving to
-California would only improve your lifestyle during the daylight hours
-of 2 days of the week.
+if you spend 5 days a week in the office, you won't appreciate sunny
+weather much during that time. Thus, moving to California would only
+improve your lifestyle during the daylight hours of 2 days of the week.
 
 Next, analyze all costs associated with the other scenario
 e.g. higher property costs in California, higher commute time to work,
