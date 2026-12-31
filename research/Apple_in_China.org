@@ -1,0 +1,139 @@
+#+TITLE: Apple in China
+#+AUTHOR: Notes by Dilip Warrier
+#+DATE: 2026-12-31
+#+OPTIONS: toc:t num:nil
+
+* Apple in China
+
+Apple turned to outsourced manufacturing under financial pressure,
+then built deep supplier capabilities in China. According to these
+notes, that relationship gave Apple manufacturing scale and a major
+retail market, while helping China develop an electronics supply
+chain—and eventually a formidable domestic competitor in Huawei.
+
+These notes cover mostly Chapter 1 and a few later episodes from
+Patrick McGee's book. They reflect my Google Keep notes rather than a
+complete account of the book.
+
+** Why Apple turned to outsourcing
+
+In the mid-1990s, under CEO Gil Amelio, Apple faced a serious financial
+crisis, including a $740 million loss and shrinking cash reserves.
+Keeping its own factories running was no longer viable.
+
+Apple moved away from its founding principle of in-house manufacturing.
+In 1996, it sold its Colorado plant to SCI Systems, beginning a
+strategic shift toward outsourcing.
+
+*** An earlier experiment: Canon and the LaserWriter
+
+Contract manufacturing means hiring another company to build hardware
+instead of running your own factories. Apple had already experimented
+with foreign contract manufacturing through its LaserWriter partnership
+with Canon in Japan.
+
+Apple engineered a custom board and attached it to a Canon copier. The
+combination of the Mac, PageMaker software, and the printer helped
+catalyze desktop publishing. The partnership showed that Apple could
+outsource complex hardware without losing product quality.
+
+** Why Beijing welcomed Apple and Tesla
+
+The book uses the "catfish effect" to explain Beijing's thinking. In
+the analogy, sardines kept in a tank move to escape a catfish; the
+activity supposedly improves their taste. Applied to industry, a
+strong foreign competitor pushes local companies to improve.
+
+- In electronics, Beijing believed Apple would encourage local
+  suppliers to improve manufacturing and design. Chinese suppliers
+  developed stronger electronics capabilities as a result.
+- In electric vehicles (EVs), Beijing used the same analogy when it
+  welcomed Tesla's first gigafactory in Shanghai. The goal was to help
+  local suppliers master EV manufacturing, strengthen domestic
+  manufacturers, and support exports.
+
+** The scale of Apple's commitment
+
+My notes say that Tim Cook promised in 2019 that Apple would invest
+$275 billion in China over the following five years.
+
+They describe the pledge as larger than any government scheme investing
+in another country. For comparison, they say the Marshall Plan
+invested orders of magnitude less across Europe.
+
+My notes do not record the Marshall Plan's exact total or whether this
+comparison adjusts for inflation. I treat it as a scale comparison, not
+a precise calculation.
+
+** Early retail chaos in China
+
+Strong demand helped Apple's revenue, but supply limits created
+operational problems in its Chinese stores.
+
+A Genius Bar is the in-store technical support counter at an Apple
+Store. As demand grew, Apple repurposed these spaces to move inventory:
+
+1. Severe supply constraints met high consumer demand.
+2. Scalper networks organized buyers to queue at stores in Shanghai
+   and Beijing.
+3. The buyers resold iPhones in rural areas for substantial profits.
+4. Stores closed Genius Bars and installed extra cash registers to
+   handle the volume.
+5. A confrontation in a queue turned violent, prompting Chinese
+   security forces to intervene inside a store.
+
+** Huawei and US sanctions
+
+Apple's manufacturing relationships in China had an unintended
+consequence: they helped a domestic competitor improve its hardware.
+
+*** How Huawei caught up
+
+In the early 2010s, Apple executives discovered that Huawei was
+recruiting trained manufacturing workers from Foxconn, an Apple
+partner, to build its own production lines. Huawei used that expertise
+to improve its hardware quality and become a direct competitor.
+
+*** The revenue slump
+
+A guidance cut occurs when a public company lowers its expected
+financial results for investors. My notes place a surprise revenue
+slump in China in late 2018, in Apple's first fiscal quarter of 2019.
+Tim Cook issued a rare guidance cut.
+
+The notes identify Huawei's Mate 20 series as the primary driver. It
+rivaled the iPhone in performance, design, and price.
+
+*** Sanctions and Apple's reprieve
+
+Sanctions are government restrictions on trade or access to specific
+technologies. By 2019, Huawei was poised to dominate the Chinese
+market.
+
+That year, the Trump administration imposed severe sanctions on
+Huawei, restricting access to US technologies such as Qualcomm 5G
+chips. Huawei's market share collapsed, giving Apple a reprieve to
+stabilize and recover its position in Greater China.
+
+#+BEGIN_EXAMPLE
+1996               Early 2010s          Late 2018          2019
+Apple sells its    Huawei recruits      Mate 20 competes;  US sanctions
+Colorado plant;    Foxconn talent       Apple faces a      restrict Huawei;
+outsourcing                             China slump        Apple recovers
+accelerates
+#+END_EXAMPLE
+
+** Summary
+
+- Financial pressure drove Apple toward outsourcing, building on its
+  earlier partnership with Canon.
+- China welcomed foreign manufacturers to strengthen local suppliers,
+  applying the catfish analogy to both Apple and Tesla.
+- Apple's investment brought scale, while demand and supply constraints
+  created retail problems.
+- Huawei benefited from manufacturing expertise, then lost ground
+  after US sanctions, giving Apple a reprieve.
+
+** References
+
+- "Apple in China", by "Patrick McGee".
