@@ -8,7 +8,7 @@ description: Convert technical text into styled Org mode and recommend whether i
 Use this skill when the user wants to turn text into a technical Org document
 or decide where such a document belongs in this repository.
 
-1. Read `~/projects/conventions/writing_style.org` for the current writing and
+1. Read `~/projects/conventions/docs/WritingConventions.org` for the current writing and
    Org mode conventions. If it is unavailable, say so and ask the user to
    provide it rather than guessing its contents.
 2. Obtain the source text from the user. Preserve its meaning, technical
